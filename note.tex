@@ -1,0 +1,525 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[
+  paperwidth=25.0cm,
+  paperheight=400.0cm,
+  left=1cm,
+  right=1cm,
+  top=0cm,
+  bottom=0cm
+]{geometry}
+
+\usepackage{graphicx}
+\emergencystretch=3em
+\hbadness=10000
+\tolerance=9999
+
+% 🔥 REMOVE isso:
+% \usepackage[utf8]{inputenc}
+% \usepackage[T1]{fontenc}
+
+% 🔥 USE isso:
+\usepackage{fontspec}
+
+\usepackage[brazil]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{hyperref}
+\usepackage{xcolor}\title{\centering Algebra Linear com aplicações - pag.122}
+
+\author{}
+\date{}
+
+\begin{document}
+\maketitle{}
+
+{\centering \includegraphics[width=5cm]{./res/ebook.jpg} \par}
+
+
+
+
+
+
+\section*{algebra linear do pricipio ao verbo}
+\section*{Historia...}
+\section*{Frase marcante}
+Conhecer algo nao é so saber como fuciona e sim entender todas as razoes de sua existencia, 
+\section*{comessa aqui}
+
+
+
+
+
+
+\section*{}
+\begin{center}
+\Huge \textbf{Flash-Card Session}
+\end{center}
+\vspace{1em} % Espaço vertical
+\noindent
+Nesta seção, denominada \textbf{Flash-Card Session}, serão armazenados e organizados todos os flash cards criados ao longo do estudo do livro. Cada flash card contém perguntas e respostas que ajudam a revisar e fixar os conceitos importantes abordados no material. 
+O objetivo desta seção é fornecer uma forma prática de \textit{recall} ativo, permitindo que o leitor revise rapidamente os pontos principais do livro, reforçando o aprendizado de forma eficiente e contínua.
+Recomendo este aplicativo para flash cards \textcolor{blue}{\textbf{\href{https://apps.ankiweb.net/}{https://apps.ankiweb.net/}}} 
+
+\begin{center}
+\colorbox{blue!30}{\Large\textbf{CAPÍTULO 1 - SISTEMAS DE EQUACOES LINEARES E MATRIZES}}
+\end{center}
+
+\section*{Flash-Card 1 - Algebra Linear com aplicações}
+Definição de uma equação linear do tipo $ax + b = c$\dotfill$\begin{aligned}\underbrace{a}_{\text{coeficiente}}\,\underbrace{x}_{\text{variável ou incógnita}}\,\underbrace{b}_{\text{termo independente}}\,\end{aligned}$\\
+Posso ter equação lineares com raiz, logaritmo, seno, potência maior que 1\dotfill não\\
+O que é um sistema de equação lineares\dotfill um conjunto de equações lineares\\
+Uma reta num sistema bidimensional pode ser representado por\dotfill $ax + by = c$ \\
+Um plano num sistema tridimensional pode ser representado por\dotfill $ax + by + cz = d$ \\
+Definição de equação linear na Álgebra linear\dotfill$a_1 x_1 + a_2 x_2 + \cdots + a_n x_n = b$\\
+Maior potência de um sistema linear\dotfill 1 \\
+Defina uma equação linear homogênea\dotfill$a_1 x_1 + a_2 x_2 + \cdots + a_n x_n = 0$\\
+O que é isso: $a_1 x_1 + a_2 x_2 + \cdots + a_n x_n = 0 $\dotfill equação linear homogênea\\
+Definição de um sistema linear com \textbf{M} equações e \textbf{N} incógnitas \dotfill $\begin{aligned}a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n &= b_1 \\a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n &= b_2 \\&\;\;\vdots \\a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n &= b_m\end{aligned}$
+
+\section*{Flash-Card 2 - Algebra Linear com aplicações}
+De regra, todos os sistemas lineares podem ter 3 possibilidades\dotfill nenhuma, uma ou uma infinidade de soluções\\
+Defina o nome disso $(S_1,S_2.....,S_n)$\dotfill ênupla ordenada\\
+O que é uma ênupla ordenada\dotfill sequência finita e ordenada de \textbf{n} elementos\\
+Existem quantas possibilidades para um sistema linear 2x2\dotfill 3 possibilidades\\
+Se o sistema linear possuir uma ou mais soluções, dizemos que ele é\dotfill sistema linear consistente\\
+Se o sistema linear não tiver solução, dizemos que ele é\dotfill sistema linear inconsistente\\
+Tanto sistemas lineares 2x2 e 3x3 têm o mesmo tipo de soluções, quais\dotfill nenhuma, uma ou uma infinidade de soluções\\
+Cada equação linear em um sistema linear é uma reta?\dotfill sim\\
+Defina os 3 tipos de gráficos de um sistema linear 2x2\dotfill $\begin{aligned}{\centering \includegraphics[width=5cm]{./res/image1.jpg}}\end{aligned}$\\
+Visão geométrica da solução de um sistema linear 2x2 e 3x3\dotfill $\begin{aligned}{\centering \includegraphics[width=5cm]{./res/image2.jpg}}\end{aligned}$\\
+
+\section*{Flash-Card 3 - Algebra Linear com aplicações}
+Hiperplano é acima de quantas variaveis?\dotfill 4\\ 
+Defina a Forma geométrica  ax+by=c\dotfill reta\\ 
+Defina a Forma geométrica  ax+by+cz=d\dotfill plano\\ 
+Defina a Forma geométrica  ax+by+cz+dw=e\dotfill hiperplano\\
+Definição formal de um hiperplano\dotfill $a_1x_1 + a_1x_1 +\cdots+ a_nx_n = b$ \\
+Definição formal de uma ênupla ordenada\dotfill$(S_1,S_2.....,S_n)$\\
+
+\section*{Flash-Card 4 - Algebra Linear com aplicações}
+Tipos de soluções de sistemas lineares e suas apreviações \dotfill $\begin{aligned}{\centering \includegraphics[width=8cm]{./res/image3.jpg}}\end{aligned}$\\
+Defina SPD,SPI,SI \dotfill  $\begin{aligned}SPD(\textbf{S}istema\;\textbf{P}ossivel\;\textbf{D}eterminado)\\SPI(\textbf{S}istema\;\textbf{P}ossivel\;\textbf{I}ndeterminado)\\SI(\textbf{S}istema\;\textbf{I}mpossivel)\end{aligned}$\\ 
+
+\section*{Flash-Card 5 - Algebra Linear com aplicações}
+solução de uma matriz\dotfill valores das variáveis que satisfazem todas as equações ao mesmo tempo\\
+sistema linear consistente tem quantas soluções\dotfill uma ou infinitas soluções\\
+O que significa matriz\dotfill coleção retangular de números\\
+Três formas de resolver equações lineares 2x2 \dotfill Comparação, Adição, Substituição\\
+Três formas de operações com linha \dotfill
+$\fbox{$L_i \longleftrightarrow L_j$} \quad
+\fbox{$L_i \longrightarrow k \cdot L_i, \; k \neq 0$} \quad
+\fbox{$L_i \longrightarrow L_i + k \cdot L_j$}$\\
+Definição de uma matriz aumentada\dotfill
+$
+\left[
+\begin{array}{cccc|c}
+a_{11} & a_{12} & \cdots & a_{1n} & b_1 \\
+a_{21} & a_{22} & \cdots & a_{2n} & b_2 \\
+\vdots & \vdots & \ddots & \vdots & \vdots \\
+a_{m1} & a_{m2} & \cdots & a_{mn} & b_m\\
+\end{array}
+\right]
+$\\
+Defina o método de Comparação\dotfill isola a mesma variável em cada equação e depois compara as duas expressões\\
+Defina o método de Adição\dotfill elimina uma variável somando ou subtraindo as equações\\
+Defina o método de Substituição\dotfill resolve uma variável em uma equação e substitui na outra\\
+
+\section*{Flash-Card 6 - Algebra Linear com aplicações}
+Variáveis livres só aparecem em qual caso de sistema linear \dotfill SPI\\
+Variáveis livres possuem pivô \dotfill não\\
+Definição de pivô \dotfill Pivô é o primeiro número não nulo $(\neq 0)$ de uma linha\\
+Pivô é sempre 1 \dotfill não\\
+O que é uma variável \dotfill nome para um número desconhecido\\
+Variáveis livres têm pivô na sua coluna \dotfill não têm pivô\\
+Fórmula geral das variáveis livres \dotfill$\boxed{\text{nº de variáveis livres} = \text{nº total de variáveis} - \text{nº de pivôs}}$\\
+
+\section*{Flash-Card 7 - Algebra Linear com aplicações}
+Qual parâmetro normalmente é usado para equações paramétricas\dotfill t\\
+Coloque na forma paramétrica $y = x^2$\dotfill $\left\{\begin{aligned}x &= t \\y &= t^2\end{aligned}\right.\quad t \in \mathbb{R}$\\
+O que é parametrizar\dotfill Descrever todos os pontos de uma equação\\
+O parâmetro $t$ percorre cada ponto da função\dotfill sim\\
+
+\section*{Flash-Card 8 - Algebra Linear com aplicações}
+Esta matriz está em qual forma? $ 
+\begin{bmatrix}
+1 & 0 & 0 & 1 \\
+0 & 1 & 0 & 2 \\
+0 & 0 & 1 & 3
+\end{bmatrix}
+$\dotfill Forma escalonada reduzida por linhas.\\ 
+
+O que é FERL?\dotfill Forma escalonada reduzida por linhas\\ 
+
+4 regras para saber se uma matriz é FERL:\dotfill $
+\begin{aligned}
+\textbf{Zeros embaixo}\\ 
+\textbf{Pivôs iguais a 1}\\  
+\textbf{Pivôs em escada}\\
+\textbf{Coluna do pivô limpa}\\
+\end{aligned}$\\
+
+O que é uma matriz escalonada?\dotfill Quando está organizada na forma de escada.\\  
+
+Diferença entre matriz escalonada e FERL:\dotfill$
+\begin{aligned}
+ME - \text{zeros abaixo dos pivôs}\\
+FERL - \text{zeros abaixo e acima de cada pivô}\\ 
+\end{aligned}$\\
+
+Tem quantas soluções? $
+\begin{bmatrix}
+1 & 0 & 0 & 0 & 3 \\
+0 & 1 & 0 & 0 & -1 \\
+0 & 0 & 1 & 0 & 0 \\
+0 & 0 & 0 & 1 & 5
+\end{bmatrix}
+$ \dotfill Uma única solução\\
+
+Esse sistema é um sistema impossível? Por quê? $
+\begin{bmatrix}
+1 & 0 & 0 & 0 & 3 \\
+0 & 1 & 0 & 0 & -1 \\
+0 & 0 & 0 & 0 & 1 \\
+\end{bmatrix}
+$ \dotfill $0 = 1$ contradição\\
+
+Fórmula da forma matricial:\dotfill $AX = B$\\ 
+
+\section*{Flash-Card 9 - Algebra Linear com aplicações}
+Pivô também pode ser \dotfill variáveis líderes\\ 
+O que é variável líder\dotfill variável que tem pivô\\ 
+Definição de sistemas lineares homogêneos\dotfill $\begin{aligned}{\centering \includegraphics[width=4cm]{./res/image5.png}}\end{aligned}$\\ 
+Qual o nome da solução de um sistema linear homogêneo\dotfill solução nula\\
+O que é a eliminação de Gauss-Jordan\dotfill um algoritmo\\ 
+O que o algoritmo da eliminação de Gauss-Jordan faz\dotfill transforma uma matriz em FERL\\ 
+Como saber se um sistema é impossível\dotfill se aparecer esse tipo de linha $\begin{bmatrix}0 & 0 & 0 \mid 5\end{bmatrix}$\\ 
+
+\section*{Flash-Card 10 - Álgebra Linear com aplicações}
+Eliminação gaussiana, a matriz fica em qual forma\dotfill forma escalonada\\ 
+Eliminação de Gauss-Jordan, a matriz fica em qual forma\dotfill FERL\\ 
+O que Gaussiana e Gauss-Jordan usam para resolver sistemas lineares\dotfill operações elementares nas linhas\\ 
+Qual o objetivo da eliminação de Gauss\dotfill transformar uma matriz em forma escalonada\\ 
+Qual o objetivo da eliminação de Gauss-Jordan\dotfill transformar uma matriz em FERL\\ 
+Qual o passo final da eliminação de Gauss\dotfill substituição retroativa\\ 
+O que é substituição retroativa\dotfill resolve o sistema de baixo para cima\\ 
+
+\section*{Flash-Card 11 - Álgebra Linear com aplicações}
+O que é um sistema linear homogêneo\dotfill todos os termos independentes são zeros\\ 
+O que é um termo independente\dotfill números que não são coeficientes de variável\\  
+Quando o sistema linear homogêneo tem nenhuma solução\dotfill sempre vai ter uma ou infinitas soluções\\ 
+Quando o sistema linear homogêneo tem uma solução única\dotfill número de equações é igual ao número de incógnitas\\ 
+Quando o sistema linear homogêneo tem infinitas soluções\dotfill número de incógnitas é maior que o número de equações\\ 
+Sistema linear homogêneo nunca vai ter nenhuma solução?\dotfill verdade\\ 
+
+\section*{Flash-Card 12 - Álgebra Linear com aplicações}
+Notação para definição de uma matriz \dotfill \( A = [a_{ij}]_{m \times n}\;\; ou \;\;[a_{ij}], \ (A)_{ij} = a_{ij} \)\\ 
+Matriz com somente uma coluna é denominada \dotfill matriz coluna ou vetor coluna\\ 
+Matriz com somente uma linha é denominada \dotfill matriz linha ou vetor linha\\ 
+Qual o nome dado à diagonal de uma matriz \dotfill diagonal principal\\ 
+Matrizes de tamanhos diferentes podem ser somadas ou subtraídas \dotfill não\\ 
+Quando uma matriz é igual a outra \dotfill mesma ordem e elementos iguais\\ 
+Matrizes de tamanhos distintos podem ser somadas e subtraídas? \dotfill não podem\\ 
+O que é múltiplo escalar \dotfill quando multiplica uma matriz por um escalar\\ 
+O que é um escalar \dotfill um número real\\  
+Defina $\begin{aligned}{\centering \includegraphics[width=5cm]{./res/image6.png}}\end{aligned}$ \dotfill diagonal principal\\  
+Resolva $\begin{aligned}{\centering \includegraphics[width=5cm]{./res/image7.png}}\end{aligned}$ \dotfill$\begin{aligned}{\centering \includegraphics[width=5cm,height=3cm]{./res/image8.png}}\end{aligned}$\\ 
+
+\section*{Flash-Card 13 - Álgebra Linear com Aplicações}
+O nome disso é $\mathrm{tr}(M)$,\dotfill  traço de uma matriz $M$ \\
+O que é matriz em bloco \dotfill matriz dividida em várias submatrizes menores \\
+Defina matriz particionada \dotfill a matriz completa dividida em blocos \\
+Defina matriz subdividida \dotfill cada bloco individual \\
+Matriz transposta de $A$ \dotfill $A^T$ \\
+A matriz transposta também serve para \dotfill mudar a dimensão da matriz \\
+Como denotar o traço de $A$ \dotfill $\mathrm{tr}(A)$ \\
+O que é o traço de uma matriz \dotfill soma dos elementos da diagonal principal de uma matriz \\
+O traço de uma matriz só funciona para \dotfill matrizes quadradas \\
+A ordem importa na multiplicação de matrizes \dotfill sim \\
+
+\section*{Flash-Card 14 - Álgebra Linear com Aplicações}
+Multiplicar uma matriz identidade muda a matriz final\dotfill não\\ 
+Diagonal principal só existe em?\dotfill matrizes quadradas\\ 
+O que são leis da associatividade\dotfill A forma de agrupar os termos não altera o resultado final.\\ 
+Matriz onde todos os elementos são nulos é denominada\dotfill matriz zero ou matriz nula\\ 
+O que eu uso para fazer aritmética com matriz\dotfill aritmética matricial\\ 
+Regra básica da matriz identidade\dotfill $A I_n = A \quad \text{e} \quad I_m A = A $\\ 
+Uma matriz identidade também pode ser definida como\dotfill forma escalonada reduzida por linha\\  
+Propriedades de matrizes zero\dotfill $\begin{aligned}{\centering \includegraphics[width=6cm]{./res/image9.png}}\end{aligned}$\\ 
+
+\section*{Flash-Card 15 - Álgebra Linear com Aplicações}
+rropriedade de uma matriz invertível A\dotfill $\boxed{AA^{-1} = I\;e\;A^{-1}A = I}$\\ 
+Para que serve o determinante\dotfill saber se uma matriz é invertível\\ 
+Qual seria o símbolo de uma matriz inversa de A\dotfill $A^{-1}$\\ 
+Em quais casos uma matriz tem inversa\dotfill quadrada, e $det() \neq 0$\\ 
+Em matrizes a ordem importa nas operações?\dotfill sim\\ 
+Notação de um determinante de uma matriz A\dotfill det(A)\\ 
+Como saber se uma matriz é invertível\dotfill $det() \neq 0$\\ 
+Se o $det(A) \ne 0$, a matriz é invertível\dotfill é invertível;\\ 
+Determinante de uma matriz 2x2 $A =\begin{bmatrix}a & b \\c & d \end{bmatrix}$\dotfill $\boxed{det(A) = ad - bc}$\\ 
+Teorema para descobrir a inversa de uma matriz A 2x2\dotfill$\begin{aligned}{\centering \includegraphics[width=12cm]{./res/image10.png}}\end{aligned}$\\ 
+
+\section*{Flash-Card 16 - Álgebra Linear com Aplicações}
+Umaa matriz eee invertível se\dotfill teterminante for diferente de zero\\ 
+Uma matriz invertivel pode ter inversa\dotfill sim\\ 
+Qual o nome disso p(A)\dotfill polinomio matricial de A\\
+Inversa do produto matricial\dotfill$\begin{aligned}{\centering \includegraphics[width=12cm]{./res/image11.png}}\end{aligned}$\\
+Propriedades da transposta de uma matriz\dotfill$\begin{aligned}{\centering \includegraphics[width=12cm]{./res/image13.png}}\\{\centering \includegraphics[width=12cm]{./res/image14.png}}\end{aligned}$\\
+Propriedades de pootencia de uma matriz\dotfill$\begin{aligned}{\centering \includegraphics[width=12cm]{./res/image12.png}}\end{aligned}$\\
+
+\section*{Flash-Card 17 - Álgebra Linear com Aplicações}
+Qual letra normalmente representa uma matriz identidade\dotfill I\\ 
+Qualquer matriz elementar e invertível\dotfill verdade\\ 
+Qual a letra comum para denotar uma matriz elementar\dotfill E\\  
+O que significa isso $[A \mid I]$\dotfill anexando duas matrizes lado a lado\\ 
+Solução trivial está relacionada com \dotfill sistemas lineares homogêneos\\ 
+Condição para invertibilidade de uma matriz \dotfill $det(A) \ne 0$\\ 
+Denominar uma matriz diagonal\dotfill Mnxn cujas entradas fora da diagonal principal são todas zeros\\ 
+Matriz diagonal D, fórmula simples(D.$D^{-1}$)\dotfill $D^{-1} \text{ é a inversa de } D \iff D \cdot D^{-1} = D^{-1} \cdot D = I_n$\\ 
+Esse expressão ad - bc é denominada \dotfill determinante\\ 
+$\begin{aligned}{\centering \includegraphics[width=9cm]{./res/image16.png}}\end{aligned}$\dotfill$\begin{aligned}{\centering \includegraphics[width=8cm]{./res/image17.png}}\end{aligned}$\\ 
+Como provar isso AB = I e BA = I\dotfill$\begin{aligned}{\centering \includegraphics[width=12cm]{./res/image15.png}}\end{aligned}$\\
+
+\section*{Flash-Card 17.1 - Álgebra Linear com Aplicações}
+Fórmulas das operações de linha\dotfill$L_i \leftrightarrow L_j \qquad L_i \rightarrow kL_i \qquad L_i \rightarrow L_i + kL_j$\\ 
+Qual o nome disso p(A)\dotfill polinômio matricial de A\\ 
+Aplique $L_1 \leftrightarrow L_2$ $\begin{bmatrix}1 & 2 \\ 3 & 4\end{bmatrix}$ \dotfill $\begin{bmatrix}3 & 4 \\ 1 & 2\end{bmatrix}$ \\
+Aplique $L_1 \rightarrow 2L_1$ $\begin{bmatrix}1 & 2 \\ 3 & 4\end{bmatrix}$ \dotfill $\begin{bmatrix}2 & 4 \\ 3 & 4\end{bmatrix}$ \\
+Aplique $L_2 \rightarrow L_2 - 3L_1$ $\begin{bmatrix}1 & 2 \\ 3 & 4\end{bmatrix}$ \dotfill $\begin{bmatrix}1 & 2 \\ 0 & -2\end{bmatrix}$\\ 
+Propriedades da matriz zero\dotfill
+$\begin{aligned}
+A+(-A)&=O\\
+A+O&=A\\
+A-O&=A\\
+kO&=O\\
+AO&=O
+\end{aligned}$\\ 
+Defina algumas regras para classificar SI, SPI, SPD\dotfill$\begin{aligned}{\centering \includegraphics[width=12cm]{./res/image26.png}}\end{aligned}$\\
+
+\section*{Flash-Card 17.2 - Álgebra Linear com Aplicações}
+Qual o nome disso p(A)\dotfill polinômio matricial de A\\
+Notação do traço de uma matriz A\dotfill tr(A)\\
+Matrizes não quadradas têm traço\dotfill não\\
+A transposta muda o traço\dotfill não, $\text{tr}(A^T) = \text{tr}(A)$\\
+Fórmula do traço de uma matriz A\dotfill $\text{tr}(A) = a_{11} + a_{22} + a_{33} + \cdots + a_{nn}$\\
+Defina o traço dessa matriz,$A = \begin{bmatrix} 2 & 0 \\ 0 & 3 \end{bmatrix}$\dotfill  $tr(A)=5$\\
+
+\begin{center}
+\colorbox{blue!30}{\Large\textbf{CAPÍTULO 2 - DETERMINANTES}}
+\end{center}
+
+\section*{Flash-Card 18 - Álgebra Linear com Aplicações}
+Determinante de uma matriz A1x1\dotfill $\det(A) = \det(a_{11}) = a_{11}$\\
+$\det(A) = 0$\dotfill não tem inversa\\
+$\det(A) \neq 0$\dotfill tem inversa\\
+O que é cofator em uma matriz\dotfill número associado a cada elemento de uma matriz quadrada\\
+Existe cofator em matrizes não quadradas\dotfill não existe\\
+Só existe cofator em\dotfill matriz quadrada\\
+O cofator é usado onde\dotfill Teorema de Laplace\\
+Fórmula do cofator\dotfill $C_{ij} = (-1)^{i+j} \cdot M_{ij}$\\
+Faça a matriz de cofatores $\begin{aligned}{\centering \includegraphics[width=5cm]{./res/image18.png}}\end{aligned}$\dotfill $\begin{aligned}{\centering \includegraphics[width=7cm]{./res/image19.png}}\end{aligned}$\\
+
+\section*{Flash-Card 19 - Álgebra Linear com Aplicações}
+O que eu uso para calcular determinantes de matrizes 3x3\dotfill Regra de Sarrus\\ 
+Na regra de Sarrus eu tenho dois tipos de diagonais\dotfill Diagonal (principal/secundária)\\ 
+O que eu uso para calcular determinantes de matrizes nxn\dotfill método de expansão por cofatores \\ 
+método de expansão por cofatores (conhecido como ?)\dotfill Expansão de Laplace\\
+Expansão de Laplace calcula qualquer determinante de matrizes quadradas?\dotfill verdade\\ 
+aplique a Regra de Sarrus $\begin{pmatrix} a & b & c \\ d & e & f \\ g & h & i \end{pmatrix}$\dotfill $\begin{pmatrix} a & b & c & a & b \\ d & e & f & d & e \\ g & h & i & g & h \end{pmatrix}$\\ 
+Calcule o determinante da matriz 1x1:$\begin{pmatrix} 5 \end{pmatrix}$\dotfill$\det\begin{pmatrix} 5 \end{pmatrix} = 5$\\
+Calcule o determinante da matriz 2x2:$\begin{pmatrix} 4 & 1 \\ 6 & 2 \end{pmatrix}$\dotfill$\det\begin{pmatrix} 4 & 1 \\ 6 & 2 \end{pmatrix} = 4\cdot2 - 1\cdot6 = 8 - 6 = 2$\\ 
+Calcule o determinante da matriz 3x3:$\begin{pmatrix} 1 & 2 & 3 \\ 0 & 4 & 5 \\ 1 & 0 & 6 \end{pmatrix}$\dotfill$\begin{aligned}{\centering \includegraphics[width=8cm]{./res/image20.png}}\end{aligned}$
+
+\section*{Flash-Card 20 - Álgebra Linear com Aplicações}
+Mixj é definido como \dotfill determinante da submatriz\\
+Defina o nome disso: $\begin{pmatrix} + & - & + \\ - & + & - \\ + & - & + \end{pmatrix}$ \dotfill matriz de sinais\\
+Faça uma matriz de sinais 3x3 \dotfill $\begin{pmatrix} + & - & + \\ - & + & - \\ + & - & + \end{pmatrix}$\\
+Melhor escolha de linha e coluna para o teorema de Laplace \dotfill maior quantidade de zeros\\
+$\begin{aligned}{\centering \includegraphics[width=5cm]{./res/image22.png}}\end{aligned}$ \dotfill $\begin{aligned}{\centering \includegraphics[width=9cm]{./res/image21.png}}\end{aligned}$\\
+Fórmulas de expansão em cofatores de linha e coluna \dotfill $\begin{aligned}{\centering \includegraphics[width=9cm]{./res/image23.png}}\end{aligned}$\\
+$a_{1,1}$, user expansão de cofatores linha e coluna $\begin{aligned}{\centering \includegraphics[width=5cm]{./res/image24.png}}\end{aligned}$ \dotfill $\begin{aligned}{\centering \includegraphics[width=9cm]{./res/image25.png}}\end{aligned}$
+
+\section*{Flash-Card 21 - Álgebra Linear com Aplicações}
+O que é uma matriz elementar\dotfill Matriz que passou por operações de linha\\ 
+Determinante de uma matriz triangular inferior, superior ou diagonal\dotfill produto da diagonal\\ 
+Matriz [A] com uma linha ou coluna de zeros, o det(A) é\dotfill det(A) = 0\\
+Determinante de uma matriz elementar pode ser zero\dotfill nunca pode ser zero\\ 
+Determinante de uma matriz com duas linhas ou colunas proporcionais\dotfill det(A)=0\\ 
+O que eu uso para resolver sistemas lineares com determinantes\dotfill Regra de Cramer\\ 
+O que a regra de Cramer faz\dotfill resolve sistemas lineares com determinantes\\ 
+$A = \begin{bmatrix} 1 & 3 \\ 2 & 4 \end{bmatrix}, \quad B = \begin{bmatrix} 1 & 3 \\ 6 & 4 \end{bmatrix}, \quad C = \begin{bmatrix} 1 & 3 \\ 8 & 8 \end{bmatrix}$\dotfill $\boxed{\det(C) = \det(A) + \det(B)}$\\  
+
+\section*{Flash-Card 22 - Álgebra Linear com Aplicações}
+Qual é o determinante da identidade?\dotfill 1\\ 
+Determinante de matriz triangular?\dotfill Produto dos elementos da diagonal\\ 
+A transposta muda o determinante?\dotfill não muda\\ 
+Qual é a relação de det(AB)?\dotfill det(AB)=det(A)det(B)\\ 
+Matriz com linhas ou colunas proporcionais: o determinante é\dotfill zero\\
+Como se lê isso, adj(A)?\dotfill adj(A) (lê-se ``adjunta de A'')\\ 
+O que é isso, adj(A)?\dotfill a transposta da matriz de cofatores de A\\ 
+Defina det(AB)\dotfill det(AB)=det(A)det(B)\\ 
+A inversa de uma matriz A usando sua adjunta\dotfill $A^{-1} = \frac{1}{\det(A)} \operatorname{adj}(A)$\\ 
+Propriedade do determinante da matriz inversa\dotfill  $\det(A^{-1}) = \frac{1}{\det(A)}$\\ 
+
+\begin{center}
+    \colorbox{blue!30}{\Large\textbf{CAPÍTULO 3 - ESPAÇOS VETORIAIS EUCLIDIANOS}}
+\end{center}
+
+\section*{Flash-Card 23 - Álgebra Linear com Aplicações}
+Caracteristicas de um vetor\dotfill sentido,direcao,(conprimento ou magnitude)\\ 
+Em quais casos dois vetores sao iguais v=w\dotfill quando tem o mesmo sentido,direcao,(comprimento ou manitude)\\ 
+Atributos de um $\vec{O}\dotfill $magnitude=0,sentido e direcao nulos\\ 
+Defino o nome disso $\vec{O}$\dotfill vetor zero ou vetor nulo\\ 
+Nome do vetor que resulta de uma operacao de vetores\dotfill vertor resultante\\ 
+Quatos vetores por vez na regra do triangulo\dotfill 2 por vez \\
+Quatos vetores por vez na regra do paralelogramo\dotfill 2 por vez \\
+Defina esse vetor,$\vec{v} = \overrightarrow{AB}$\dotfill $\begin{aligned}{\centering \includegraphics[width=4cm]{./res/image27.png}}\end{aligned}$\\ 
+Regra do paralelogramo para Adição Vetorial\dotfill $\begin{aligned}{\centering \includegraphics[width=10cm]{./res/image28.png}}\end{aligned}$\\
+
+\section*{Flash-Card 24 - Álgebra Linear com Aplicações}
+Como se ler isso $\left|\vec{v}\right|$\dotfill modulo ou tamanho do vetor v\\ 
+O negativo de um vetor so muda o?\dotfill sentido\\ 
+O que e um vetor unitario\dotfill vetor de modulo 1\\ 
+Um escalar pode mudar a direcao de um vertor\dotfill nao\\ 
+Oque a multiplicação de um escalar pode mudar em um vertor\dotfill modulo,sentido\\ 
+Oque significa modulo de um vetor\dotfill tamanho do vetor\\ 
+Formula do vetor unitario\dotfill$\displaystyle \boxed{\hat{v} = \frac{\vec{v}}{|\vec{v}|}}$ \\ 
+formula subtracao e adicao de vetores\dotfill$\boxed{\vec{A} - \vec{B} = \vec{A} + (-\vec{B}) \quad \text{e} \quad \vec{A} + \vec{B} = \vec{B} + \vec{A}}$\\ 
+Regra do triangulo para Adição Vetorial\dotfill $\begin{aligned}{\centering \includegraphics[width=7cm]{./res/image29.png}}\end{aligned}$\\
+Defina a subtracao $\begin{aligned}{\centering \includegraphics[width=4cm]{./res/image30.png}}\end{aligned}$\dotfill$\begin{aligned}{\centering \includegraphics[width=10cm]{./res/image31.png}}\end{aligned}$\\ 
+
+\section*{Flash-Card 25 - Álgebra Linear com Aplicações}
+como se ler isso $\mathbb{R}^n$\dotfill espaço n-dimensional dos reais\\ 
+Como mudar o comprimento e o sentido de um vetor\dotfill multiplicação por escalar\\ 
+Oq e "Lei da associatividade da adição vetorial"\dotfill A ordem dos vetores não muda o resultado da soma\\ 
+Enupla do vetor zero\dotfill (0,0)\\ 
+Qual o nome dos valores dentro de um par-ordenado de um vetor\dotfill componentes\\ 
+Duas representacoes de um n-unpla ordenada\dotfill componentes de um vetor ou ponto de cordenadas\\   
+Oque isso significa $\mathbb{R}^n$\dotfill conjunto de todas as n-uplas de números reais\\
+Calcule o modulo do vetor de cordenadas P1(x1,y2) e P2(x1,y2)\dotfill \fbox{$\vec{P_1P_2} = (x_2 - x_1,\; y_2 - y_1)$}\\  
+Calcule o módulo do vetor de coordenadas P1(x1,y1,z1) e P2(x2,y2,z2)\dotfill \fbox{$\vec{P_1P_2} = (x_2 - x_1,\; y_2 - y_1,\; z_2 - z_1)$}\\
+
+\section*{Flash-Card 26 - Álgebra Linear com Aplicações}
+Quando dois vetores são iguais\dotfill mesmo módulo e mesmos valores\\ 
+O que é a norma de um vetor\dotfill comprimento ou módulo\\
+Denotamos o comprimento de um vetor V pelo símbolo\dotfill $\|\vec{v}\|$\\ 
+Norma euclidiana de um vetor\dotfill\boxed{\|\vec{v}\| = \sqrt{v_1^2 + v_2^2 + v_3^2 + \cdots + v_n^2}}\\ 
+Norma euclidiana de um vetor na forma de somatória\dotfill\boxed{\|\vec{v}\| = \sqrt{\sum_{i=1}^{n} v_i^2}}\\ 
+Propriedades mais importantes dos vetores\dotfill$\begin{aligned}{\centering \includegraphics[width=10cm]{./res/image32.png}}\end{aligned}$\\ 
+
+\section*{Flash-Card 27 - Álgebra Linear com Aplicações}
+Existe distância negativa em um vetor\dotfill não\\ 
+Distância é sempre um\dotfill módulo\\ 
+O vetor zero é o único vetor de comprimento\dotfill zero\\ 
+Um vetor de norma 1 é denominado\dotfill vetor unitário\\ 
+O que é normalizar um vetor\dotfill transformar ele em um vetor unitário\\ 
+Normalize o vetor \( \vec{W} = (2, 3) \)\dotfill$|\vec{W}| = \sqrt{2^2 + 3^2} = \sqrt{13}$$\vec{u} = \left(\frac{2}{\sqrt{13}}, \frac{3}{\sqrt{13}}\right)$\\ 
+Fórmula para obter o vetor unitário de um vetor qualquer\dotfill\fbox{$\mathbf{u} = \frac{1}{\|\mathbf{v}\|}\mathbf{v}$},$\boxed{\vec{u} = \frac{\vec{v}}{|\vec{v}|}}$\\ 
+Três propriedades básicas de um vetor\dotfill$\begin{aligned}{\centering \includegraphics[width=10cm]{./res/image33.png}}\end{aligned}$\\ 
+
+\section*{Flash-Card 28 - Álgebra Linear com Aplicações}
+Vetores canonicos podem ser chamados de\dotfill base canonica\\ 
+O que são vetores unitários canônicos\dotfill modulo=1,um componete=1 e todos os outros sao 0\\ 
+Isso e vetores unitários canônicos (1,0,0,0)\dotfill sim\\ 
+Vetores unitarios canonicos,$\mathbb{R}^2$,$\mathbb{R}^3$\dotfill $\begin{aligned}{\centering \includegraphics[width=4cm]{./res/image34.png}}\end{aligned}$$\begin{aligned}{\centering \includegraphics[width=5cm]{./res/image35.png}}\end{aligned}$\\
+
+\section*{Flash-Card 29 - Álgebra Linear com Aplicações}
+produto escalar pode ser chamado de\dotfill produto interno euclidiano\\ 
+Maior ângulo entre dois vetores\dotfill 180°\\ 
+intervalo do ângulo $\theta$ entre dois vetores\dotfill$\boxed{\begin{aligned}0 \le \theta \le \pi \;\;\;\;\; e \;\;\;\;\; 0^\circ \le \theta \le 180^\circ\end{aligned}}$\\
+Vetores podem ser vistos como\dotfill pontos no espaço\\ 
+símbolo que representa o comprimento de um vetor\dotfill $\|v\|$\\ 
+norma é um sinônimo para\dotfill comprimento\\ 
+A n-upla pode ser vista como\dotfill vetor ou ponto em $\mathbb{R}^n$\\ 
+Calcule a distância entre os vetores $u=(1,2)$, $v=(4,6)$\dotfill $\boxed{\begin{aligned}d &= \sqrt{(1 - 4)^2 + (2 - 6)^2} \\&= \sqrt{9 + 16} \\&= \sqrt{25}\\&= 5\end{aligned}}$\\ 
+fórmula do produto escalar entre dois vetores\dotfill$\boxed{\begin{aligned}u \cdot v &= \|u\| \, \|v\| \cos\theta \\\\\cos\theta &= \frac{u \cdot v}{\|u\| \, \|v\|}\end{aligned}}$\\
+fórmula da distância entre dois vetores ou pontos\dotfill$\boxed{d(u,v) = \sqrt{(u_1 - v_1)^2 + (u_2 - v_2)^2 + \cdots + (u_n - v_n)^2}}$
+
+\section*{Flash-Card 30 - Álgebra Linear com Aplicações}
+Defina isso: $\hat{\mathbf{v}}$\dotfill Vetor normalizado\\ 
+Existem quantas formas de calcular o produto escalar\dotfill 2 formas\\ 
+Produto escalar de vetores forma algébrica\dotfill   $\boxed{\mathbf{u} \cdot \mathbf{v} = u_1 v_1 + u_2 v_2 + u_3 v_3}$\\ 
+Produto escalar de vetores forma geométrica\dotfill$\boxed{\mathbf{u} \cdot \mathbf{v} = \|\mathbf{u}\| \, \|\mathbf{v}\| \cos(\theta)}$\\ 
+Calcule o produto escalar $\boxed{\mathbf{u} = (0,0,1), \mathbf{v} = (0,2,2),\theta = 45^\circ}$\dotfill$\boxed{\begin{aligned}\mathbf{u} \cdot \mathbf{v} &= (0)(0) + (0)(2) + (1)(2) = 2 \\[8pt]\mathbf{u} \cdot \mathbf{v} &= (1)(2\sqrt{2})\left(\frac{\sqrt{2}}{2}\right) = 2\end{aligned}}$
+
+\section*{Flash-Card 31 - Álgebra Linear com Aplicações}
+Notação da distância entre dois vetores $\mathbf{u}$ e $\mathbf{v}$ \dotfill $d(\mathbf{u}, \mathbf{v})$\\ 
+O que são vetores ortogonais \dotfill Vetores perpendiculares\\ 
+Dois vetores são ortogonais quando formam \dotfill $90^\circ$\\ 
+Para que serve o ângulo entre dois vetores? \dotfill Para medir o quanto eles apontam na mesma direção\\
+O que quer dizer: Norma em $\mathbb{R}^n$ \dotfill Comprimento (tamanho) de um vetor em $\mathbb{R}^n$\\ 
+Identidade do paralelogramo para vetores \dotfill $\boxed{\|\mathbf{u} + \mathbf{v}\|^2 + \|\mathbf{u} - \mathbf{v}\|^2 = 2\left(\|\mathbf{u}\|^2 + \|\mathbf{v}\|^2\right)}$\\ 
+Produto escalar (forma geométrica): $\mathbf{u}=(1,0,0), \mathbf{v}=(0,1,0), \theta=90^\circ$ \dotfill $\boxed{\mathbf{u} \cdot \mathbf{v} = \|\mathbf{u}\| \, \|\mathbf{v}\| \cos(\theta) = (1)(1)(0) = 0}$\\
+Produto escalar (forma algébrica): $\mathbf{u}=(1,2,3), \mathbf{v}=(4,5,6)$ \dotfill $\boxed{\mathbf{u} \cdot \mathbf{v} = (1)(4) + (2)(5) + (3)(6) = 32}$\\
+Distância entre vetores: $\mathbf{u}=(1,2,3), \mathbf{v}=(4,6,3)$ \dotfill $\boxed{d(\mathbf{u}, \mathbf{v}) = \sqrt{(1-4)^2 + (2-6)^2 + (3-3)^2} = 5}$\\ 
+Desigualdade triangular (distância) \dotfill $\boxed{d(\mathbf{u}, \mathbf{v}) \leq d(\mathbf{u}, \mathbf{w}) + d(\mathbf{w}, \mathbf{v})}$\\ 
+Desigualdade triangular (vetores) \dotfill $\boxed{\|\mathbf{u} + \mathbf{v}\| \leq \|\mathbf{u}\| + \|\mathbf{v}\|}$\\ 
+Desigualdade de Cauchy-Schwarz conjunto de formulas\dotfill$\fbox{$\begin{aligned}\theta &= \arccos\left( \frac{\mathbf{u} \cdot \mathbf{v}}{\|\mathbf{u}\| \|\mathbf{v}\|} \right) \\-1 &\leq \frac{\mathbf{u} \cdot \mathbf{v}}{\|\mathbf{u}\| \|\mathbf{v}\|} \leq 1 \\|\mathbf{u} \cdot \mathbf{v}| &\leq \|\mathbf{u}\| \|\mathbf{v}\|\end{aligned}$}$
+
+\section*{Flash-Card 32 - Álgebra Linear com Aplicações}
+O que são vetores ortonormais\dotfill ortonormal = perpendicular + tamanho 1\\ 
+Como se lê arccos(0)\dotfill arco cosseno de zero\\ 
+Quando dois vetores são ortogonais\\
+Qual o ângulo de arccos(0)\dotfill 90\\ 
+Como descobrir o ângulo entre dois vetores\dotfill$\boxed{\theta = \arccos\left(\frac{u \cdot v}{\|u\| \, \|v\|}\right)} $\\ 
+Onde tem que ser obrigatoriamente zero, na fórmula de cima\dotfill$\boxed{\theta = \arccos\left(\frac{0}{\|u\| \, \|v\|}\right)} $\\ 
+3 conceitos de vetores unitários canônicos\dotfill\boxed{\begin{aligned}\text{aponta exatamente na direção de um eixo coordenado} \\ \text{tem comprimento } 1 \\ \text{tem um único } 1 \text{ e o resto } 0\end{aligned}}
+
+\section*{Flash-Card 33 - Álgebra Linear com Aplicações}
+O que eu preciso para equação ponto-norma\dotfill um ponto e um vetor normal\\ 
+O que é um vetor unitário,\dotfill norma igual a 1\\ 
+O que é um vetor normal\dotfill vetor perpendicular a uma reta ou plano\\ 
+Na equação ponto-norma o vetor sempre vai ser\dotfill perpendicular à reta\\ 
+$\text{Equação ponto-norma}\quad P_0(1,2),\; \vec{n}=(2,2)\dotfill \boxed{\begin{aligned}\vec{n} \cdot \overrightarrow{P_0P} = 0 \\ \overrightarrow{P_0P} = (x - x_0,\; y - y_0) \\ 2(x - 1) + 2(y - 2) = 0 \\ 2x - 2 + 2y - 4 = 0 \\ 2x + 2y - 6 = 0 \\ x + y - 3 = 0\end{aligned}}$\\ 
+Fórmulas equação ponto-norma\dotfill$\boxed{\begin{aligned}\vec{n} \cdot \overrightarrow{P_0P} = 0 \\ \overrightarrow{P_0P} = (x - x_0,\; y - y_0) \\ \overrightarrow{P_0P} = (x - x_0,\; y - y_0,\; z - z_0) \\ a(x - x_0) + b(y - y_0) = 0 \\ a(x - x_0) + b(y - y_0) + c(z - z_0) = 0\end{aligned}}$\\ 
+
+\section*{Flash-Card 33 - Álgebra Linear com Aplicações}
+
+
+
+% 161pg -- os vetores unitarios canonicos
+
+
+
+
+
+% faca um xercicio de produto de vetor na forma algebrica ee geometrica... ee dis distanaica entre dois vetores
+% produto escalar usanod componentes
+% faca um card com soma,subtracao,divisao produto entre vetores... 
+% 159pg -- os vetores unitarios canonicos
+
+%--------------------------------------------------------------
+% oque e Espaço vetorial euclidiano
+% oque e Espaço vetorial arbitrario 
+%| Espaço        | O que tem                                  |
+%| ------------- | ------------------------------------------ |
+%| 🟦 Euclidiano | soma + multiplicação + **produto escalar** |
+%| 🟩 Arbitrário | só soma + multiplicação                    |
+% ----- 136pg
+
+
+
+
+
+
+\section*{Notas}
+euacoes ponot norma
+veja mais sobre aaa regra de crramer\\ 
+Expansão de laplace\\ 
+determinante de matriz nxn usando Expansão de laplace\\ 
+Mateiz de leontief\\ 
+equcao de leontief\\ 
+matrizes simetricas estudasr separadamente\\ 
+Resolva mais exercicios sobre eleiminacoa de gauss jordan
+estudar o algoritmo de eliminacao de gauss\\
+estudar o algoritmo de eliminacao de gauss-jordan\\
+Analise numerica\\
+eliminacao gaussiana\\
+livro - introtucao aaaa algebra almentada\\
+% determinante ≠ 0\dotfill dá pra inverter\\ 
+% determinante = 0\dotfill não dá\\ 
+estudar multiplicacao eee divisao de matrizes.......\\ 
+matriz nula = O,\\ 
+matriz indendidade = I,\\ 
+polinomio matricial
+
+\end{document}
